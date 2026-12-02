@@ -70,6 +70,8 @@ window.siteData = {
 
   supervisedAuthors: [
     { name: "Zhuoyue Wan", aliases: ["Zhuoyue WAN", "Z Wan"] },
+    { name: "Jiaqi Fan", aliases: ["Fan Jiaqi"] },
+    { name: "Jiaqian Yu", aliases: ["Yu Jiaqian"] },
     { name: "Mengze Hong", aliases: ["M Hong"] },
     { name: "Wentao Hu", aliases: ["Hu Wentao", "W Hu"] },
     { name: "Qianyao Qiang", aliases: ["Qiang Qianyao", "Q Qiang"] },
