@@ -79,7 +79,7 @@ window.siteData = {
     { name: "Ting Zhang", aliases: ["Zhang Ting", "T Zhang"] },
     { name: "Huahang Li", aliases: ["Li Huahang"] },
     { name: "Yanjie Sun", aliases: ["Sun Yanjie", "Y Sun"] },
-    { name: "Yibin Zhou", aliases: ["Zhou Yibin", "YB Zhou"] },
+    { name: "Yibin Zhou", aliases: ["Zhou Yibin", "YB Zhou", "Yibin Berry Zhou"] },
     { name: "Shuaimin Li", aliases: ["Li Shuaimin", "S Li"], activeUntilYear: 2026 },
     { name: "Wailing Ng", aliases: ["W Ng", "WL Ng"] },
     { name: "Jinwei Lu", aliases: ["J Lu"] },
