@@ -95,6 +95,76 @@ window.siteData = {
   publications: [
       {
           "year": 2027,
+          "title": "BrowseVis: Benchmarking Autonomous Visual Analytics Agents over the Open Web",
+          "authors": "Jiawei Lu, Chen Jason Zhang, Jinwei Lu, Yuanwei Song, Yuanfeng Song, Raymond Chi-Wing Wong",
+          "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 2027 · Datasets and Benchmarks Track · Accepted",
+          "link": "https://doi.org/10.1145/3862868.3871569"
+      },
+      {
+          "year": 2027,
+          "title": "Bridging the Gap: Enabling Natural Language Queries for NoSQL Databases through Text-to-NoSQL Translation",
+          "authors": "Jinwei Lu, Jiawei Lu, Chen Zhang, Zhiqian Qin, Haodi Zhang, Yuanfeng Song, Raymond Chi-Wing Wong",
+          "venue": "IEEE International Conference on Data Engineering (ICDE), 2027 · Research Track · Accepted",
+          "link": "https://arxiv.org/abs/2502.11201"
+      },
+      {
+          "year": 2027,
+          "title": "Text-to-RLS: Towards Constraint-Anchored Row-Level Security in Natural Language Database Interfaces",
+          "authors": "Jiaqi Fan, Zhuoyue Wan, Chen Jason Zhang, Xiao-Yong Wei, Haoyang Li, Yuanfeng Song, Wangze Ni, Raymond Chi-Wing Wong",
+          "venue": "IEEE International Conference on Data Engineering (ICDE), 2027 · Research Track · Accepted",
+          "link": ""
+      },
+      {
+          "year": 2027,
+          "title": "XOver: Execution-Calibrated Exemplar Contextualization for Multilingual Text-to-OverpassQL on OpenStreetMap",
+          "authors": "Zhuoyue Wan, Jiaqi Fan, Hwanhee Kim, Chen Jason Zhang, Shuaimin Li, Yuanfeng Song, Haoyang Li, Xiao-Yong Wei, Raymond Chi-Wing Wong",
+          "venue": "IEEE International Conference on Data Engineering (ICDE), 2027 · Research Track · Accepted",
+          "link": ""
+      },
+      {
+          "year": 2027,
+          "title": "Robust Model Selection for Graph Neural Networks via Knowledge-Guided Evidence Learning",
+          "authors": "Mingtao Zhang, Haoyang Li, Yang Yang, Yuming Xu, Nicole Hu, Chen Jason Zhang, Lei Chen, Qing Li",
+          "venue": "IEEE International Conference on Data Engineering (ICDE), 2027 · Research Track · Accepted",
+          "link": ""
+      },
+      {
+          "year": 2027,
+          "title": "Tackling data imbalance in high-end business markets: A multi-expert capsule network approach",
+          "authors": "Jiaqian Yu, Chen Zhang, Yuanfeng Song",
+          "venue": "Information Sciences 758, 124026, 2027",
+          "link": "https://doi.org/10.1016/j.ins.2026.124026"
+      },
+      {
+          "year": 2026,
+          "title": "VisInteract: Towards Dynamic Interactive Text-to-Visualization under Imperfect Queries",
+          "authors": "Wenxin Xu, Jinwei Lu, Hwanhee Kim, Chen Jason Zhang, Xiao-Yong Wei, Haoyang Li, Yuanfeng Song",
+          "venue": "Conference on Neural Information Processing Systems (NeurIPS), 2026 · Spotlight",
+          "link": "https://openreview.net/forum?id=taklyDq3WJ"
+      },
+      {
+          "year": 2026,
+          "title": "Train at the Moving Edge: Rollout-Efficient RL for Large Reasoning Models",
+          "authors": "Jiahao Wu, Ning Lu, Shengcai Liu, Kun Wang, Yanting Yang, Baijiong Lin, Chen Jason Zhang, Qing Li, Ke Tang",
+          "venue": "Conference on Neural Information Processing Systems (NeurIPS), 2026 · Poster",
+          "link": "https://openreview.net/forum?id=oLEiPvaZRf"
+      },
+      {
+          "year": 2026,
+          "title": "Role of Digital Video Advertisement Performance and Image Congruity in Building Brand Respect and Brand Love in the Hospitality Context: Chinese Customers’ Perspectives",
+          "authors": "Chen Zhang, Engdu Gebrewold Weldesenbet, Iljin Chung, Xinning Wang, Xin Cheng",
+          "venue": "Journal of China Tourism Research, 2026",
+          "link": "https://doi.org/10.1080/19388160.2026.2766891"
+      },
+      {
+          "year": 2026,
+          "title": "When description does the work of a glance: Alt-text quality and the dual pathways of tourist cognition",
+          "authors": "Yibin Berry Zhou, Daniel Leung, Chen Jason Zhang, Menglong Xia",
+          "venue": "Journal of Hospitality and Tourism Management 69, 101586, 2026",
+          "link": "https://doi.org/10.1016/j.jhtm.2026.101586"
+      },
+      {
+          "year": 2027,
           "title": "TACO: Token-Aware Context Optimization for Structured OpenStreetMap Query Generation",
           "authors": "Zhuoyue Wan, Wentao Hu, Hwanhee Kim, Chen Jason Zhang, Shuaimin Li, Yuanfeng Song, Ming Deng, Xiao-Yong Wei, Raymond Chi-Wing Wong",
           "venue": "ACM Conference on Management of Data (SIGMOD), 2027",
